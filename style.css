@@ -1,0 +1,89 @@
+*{
+    margin: 2px;
+    padding: 0px;
+}
+
+.txed{
+    background-color: blueviolet;
+   border: 2px solid red;
+   border-radius: 23px;
+   text-align: center;
+   margin-top: 10px;
+   padding: 5px 0px;
+
+
+}
+
+
+
+.h1 {
+ text-align: center;
+}
+
+
+
+.h1{
+    background-color: yellow;
+    color: darkgreen;
+}
+
+
+.h3 {
+    text-align: center;
+}
+
+.h3{
+    background-color: yellow;
+    color: darkgreen;
+}
+
+.img{
+    text-align: center;
+}
+.soz{
+    padding: 34px;
+}
+.h67 {
+    width: 80%;
+    
+}
+
+
+button{
+    background-color: blue;
+    color: black;
+    width: 100px;
+    height: 40px
+    
+}
+
+.h67{
+    text-align: center;
+    background-color: yellow;
+    color: rgb(3, 15, 27);
+
+}
+
+
+
+
+.y{
+    background-color: blue;
+}
+
+.q{
+    background-color: red;
+
+}
+
+.k{
+    background-color: green;
+}
+
+.r{
+    background-color: red;
+}
+
+.q{
+    background-color: black;
+}
